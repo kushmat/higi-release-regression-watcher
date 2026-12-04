@@ -1,0 +1,4 @@
+/.artifacts/
+/services.json
+/.env
+/.env.*

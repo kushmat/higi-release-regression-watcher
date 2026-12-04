@@ -1,0 +1,6 @@
+{
+  "qaRef": "refs/heads/develop",
+  "services": [
+    { "definitionId": 123, "stage": "Deploy_Stg", "tag": "@Member" }
+  ]
+}
